@@ -34,6 +34,7 @@ Note: Majority of the battles occurred in stellar systems that broke from the SA
   * Yavin - Capital of Yavin Military District
 * Southern Administrative Commission
   * Coruscant - Capital, General Government
+  * Hoth - Capital of Hoth Oblast
   * Paar - Capital of Paar Oblast
   * Obside - Capital of Obside Oblast
   * Sana - Capital of Sana Republic
