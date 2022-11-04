@@ -1,1 +1,1 @@
-Welcome to the My-own-novel wiki!
+This page is intentionally left blank.
