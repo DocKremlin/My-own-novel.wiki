@@ -1,7 +1,10 @@
 This pages lists the major stellar systems involved in the battles mentioned in the book.
 
-### Afriko Republic
+### Afriko Democratic Republic
 * St. Nicolasbourg - Capital
+
+### Allash People's Republic
+* Allash - Capital
 
 ### Coruscant Republic / Interstellar Republic (Former Southern Administrative Commission)
 * Badour
@@ -24,13 +27,13 @@ This pages lists the major stellar systems involved in the battles mentioned in 
 ### Pansus Empire
 Note: Majority of the battles occurred in stellar systems that broke from the SAC and belonged to the Interstellar Republic.
 * Territory
-** Airnos - Capital of Airnos Military District
-** Liberia - Capital of Liberia Republic
-** Mosclin - Capital, Central Oblast
-** Tomonia - Capital of Tomonia Military District
-** Yavin - Capital of Yavin Military District
+  * Airnos - Capital of Airnos Military District
+  * Liberia - Capital of Liberia Republic
+  * Mosclin - Capital, Central Oblast
+  * Tomonia - Capital of Tomonia Military District
+  * Yavin - Capital of Yavin Military District
 * Southern Administrative Commission
-** Coruscant - Capital, General Government
-** Paar - Capital of Paar Oblast
-** Obside - Capital of Obside Oblast
-** Sana - Capital of Sana Republic
+  * Coruscant - Capital, General Government
+  * Paar - Capital of Paar Oblast
+  * Obside - Capital of Obside Oblast
+  * Sana - Capital of Sana Republic
